@@ -1,4 +1,6 @@
 using System;
+using System.Collections.Generic;
+using System.Linq;
 
 // Завдання 1
 static void ShowSquare(int side, char symbol)
